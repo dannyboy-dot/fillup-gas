@@ -1,0 +1,13 @@
+name = "fillup-stations"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://dannyboy-dot.github.io,http://localhost:5179"
+DAILY_CAP = "30"
+
+# Secrets (set with `npx wrangler secret put`): GOOGLE_API_KEY, PASSCODE
+
+[[kv_namespaces]]
+binding = "COUNTER"
+id = "REPLACE_WITH_KV_ID"   # filled in at deploy (Task 12)
