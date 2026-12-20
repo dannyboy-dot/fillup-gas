@@ -1,0 +1,147 @@
+{
+ "states": {
+  "AK": "R5XCA",
+  "AL": "R30",
+  "AR": "R30",
+  "AZ": "R5XCA",
+  "CA": "SCA",
+  "CO": "SCO",
+  "CT": "R1X",
+  "DC": "R1Y",
+  "DE": "R1Y",
+  "FL": "SFL",
+  "GA": "R1Z",
+  "HI": "R5XCA",
+  "IA": "R20",
+  "ID": "R40",
+  "IL": "R20",
+  "IN": "R20",
+  "KS": "R20",
+  "KY": "R20",
+  "LA": "R30",
+  "MA": "SMA",
+  "MD": "R1Y",
+  "ME": "R1X",
+  "MI": "R20",
+  "MN": "SMN",
+  "MO": "R20",
+  "MS": "R30",
+  "MT": "R40",
+  "NC": "R1Z",
+  "ND": "R20",
+  "NE": "R20",
+  "NH": "R1X",
+  "NJ": "R1Y",
+  "NM": "R30",
+  "NV": "R5XCA",
+  "NY": "SNY",
+  "OH": "SOH",
+  "OK": "R20",
+  "OR": "R5XCA",
+  "PA": "R1Y",
+  "RI": "R1X",
+  "SC": "R1Z",
+  "SD": "R20",
+  "TN": "R20",
+  "TX": "STX",
+  "UT": "R40",
+  "VA": "R1Z",
+  "VT": "R1X",
+  "WA": "SWA",
+  "WI": "R20",
+  "WV": "R1Z",
+  "WY": "R40"
+ },
+ "areas": {
+  "NUS": {
+   "name": "the U.S.",
+   "retail": "EMM_EPMR_PTE_NUS_DPG",
+   "hub": "gulf"
+  },
+  "R1X": {
+   "name": "New England",
+   "retail": "EMM_EPMR_PTE_R1X_DPG",
+   "hub": "ny"
+  },
+  "R1Y": {
+   "name": "the Central Atlantic",
+   "retail": "EMM_EPMR_PTE_R1Y_DPG",
+   "hub": "ny"
+  },
+  "R1Z": {
+   "name": "the Lower Atlantic",
+   "retail": "EMM_EPMR_PTE_R1Z_DPG",
+   "hub": "ny"
+  },
+  "R20": {
+   "name": "the Midwest",
+   "retail": "EMM_EPMR_PTE_R20_DPG",
+   "hub": "gulf"
+  },
+  "R30": {
+   "name": "the Gulf Coast",
+   "retail": "EMM_EPMR_PTE_R30_DPG",
+   "hub": "gulf"
+  },
+  "R40": {
+   "name": "the Rocky Mountains",
+   "retail": "EMM_EPMR_PTE_R40_DPG",
+   "hub": "gulf"
+  },
+  "R5XCA": {
+   "name": "the West Coast",
+   "retail": "EMM_EPMR_PTE_R5XCA_DPG",
+   "hub": "la"
+  },
+  "SCA": {
+   "name": "California",
+   "retail": "EMM_EPMR_PTE_SCA_DPG",
+   "hub": "la"
+  },
+  "SCO": {
+   "name": "Colorado",
+   "retail": "EMM_EPMR_PTE_SCO_DPG",
+   "hub": "gulf"
+  },
+  "SFL": {
+   "name": "Florida",
+   "retail": "EMM_EPMR_PTE_SFL_DPG",
+   "hub": "ny"
+  },
+  "SMA": {
+   "name": "Massachusetts",
+   "retail": "EMM_EPMR_PTE_SMA_DPG",
+   "hub": "ny"
+  },
+  "SMN": {
+   "name": "Minnesota",
+   "retail": "EMM_EPMR_PTE_SMN_DPG",
+   "hub": "gulf"
+  },
+  "SNY": {
+   "name": "New York",
+   "retail": "EMM_EPMR_PTE_SNY_DPG",
+   "hub": "ny"
+  },
+  "SOH": {
+   "name": "Ohio",
+   "retail": "EMM_EPMR_PTE_SOH_DPG",
+   "hub": "gulf"
+  },
+  "STX": {
+   "name": "Texas",
+   "retail": "EMM_EPMR_PTE_STX_DPG",
+   "hub": "gulf"
+  },
+  "SWA": {
+   "name": "Washington",
+   "retail": "EMM_EPMR_PTE_SWA_DPG",
+   "hub": "la"
+  }
+ },
+ "hubs": {
+  "ny": "EER_EPMRU_PF4_Y35NY_DPG",
+  "gulf": "EER_EPMRU_PF4_RGC_DPG",
+  "la": "EER_EPMRR_PF4_Y05LA_DPG"
+ }
+}

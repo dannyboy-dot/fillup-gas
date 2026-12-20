@@ -1,0 +1,4 @@
+{"response": {"total": 2, "frequency": "daily", "data": [
+  {"period": "2026-12-18", "series": "EER_EPMRU_PF4_RGC_DPG", "value": 1.987, "units": "$/GAL"},
+  {"period": "2026-12-17", "series": "EER_EPMRU_PF4_RGC_DPG", "value": 2.012, "units": "$/GAL"}
+]}}

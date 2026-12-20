@@ -1,0 +1,7 @@
+{"response": {"total": 5, "frequency": "weekly", "data": [
+  {"period": "2026-12-15", "duoarea": "R20", "series": "EMM_EPMR_PTE_R20_DPG", "value": "3.41", "units": "$/GAL"},
+  {"period": "2026-12-01", "duoarea": "R20", "series": "EMM_EPMR_PTE_R20_DPG", "value": "3.52", "units": "$/GAL"},
+  {"period": "2026-12-08", "duoarea": "R20", "series": "EMM_EPMR_PTE_R20_DPG", "value": null, "units": "$/GAL"},
+  {"period": "2026-11-24", "duoarea": "R20", "series": "EMM_EPMR_PTE_R20_DPG", "value": "NA", "units": "$/GAL"},
+  {"period": "2026-12-15", "duoarea": "R30", "series": "EMM_EPMR_PTE_R30_DPG", "value": "3.01", "units": "$/GAL"}
+]}}
