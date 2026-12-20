@@ -46,3 +46,12 @@ test('directionsUrl picks Apple Maps on iPhone', () => {
   assert.equal(directionsUrl(38.6, -90.2, iphone), 'https://maps.apple.com/?daddr=38.6,-90.2');
   assert.equal(directionsUrl(38.6, -90.2, 'Mozilla/5.0 (Linux; Android 14)'), 'https://www.google.com/maps/dir/?api=1&destination=38.6,-90.2');
 });
+
+import { formatPrice } from '../../app/lib/stations.js';
+
+test('formatPrice truncates to cents like a pump sign', () => {
+  assert.equal(formatPrice(3.199), '$3.19');
+  assert.equal(formatPrice(3.1), '$3.10');
+  assert.equal(formatPrice(3.19), '$3.19');
+  assert.equal(formatPrice(null), '—');
+});

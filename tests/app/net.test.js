@@ -40,3 +40,31 @@ test('geocode returns the first Nominatim hit or null', async () => {
   globalThis.fetch = async () => { throw new TypeError('offline'); };
   assert.equal(await geocode('x'), null);
 });
+
+import { readCachedStations, saveCachedStations } from '../../app/lib/net.js';
+
+function memStorage() {
+  const m = new Map();
+  return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) };
+}
+
+test('cached stations survive a reopen for 10 minutes for the same place and radius', () => {
+  const s = memStorage();
+  const t0 = 1_000_000_000;
+  saveCachedStations(s, '38.630,-90.200,5', [{ id: 'a' }], t0);
+  assert.deepEqual(readCachedStations(s, '38.630,-90.200,5', t0 + 9 * 60 * 1000), { stations: [{ id: 'a' }], fetchedAt: t0 });
+  assert.equal(readCachedStations(s, '38.630,-90.200,5', t0 + 10 * 60 * 1000), null);
+  assert.equal(readCachedStations(s, '38.630,-90.200,10', t0 + 1000), null);
+  assert.equal(readCachedStations(memStorage(), 'x', t0), null);
+});
+
+test('a corrupt cache entry is ignored', () => {
+  const s = memStorage();
+  s.setItem('fillup.stationsCache', '{not json');
+  assert.equal(readCachedStations(s, 'k', 0), null);
+});
+
+test('fetchStations maps 503 to busy', async () => {
+  globalThis.fetch = async () => new Response('{}', { status: 503 });
+  assert.deepEqual(await fetchStations({ base: 'https://w', lat: 1, lng: 2, radius: 5, passcode: 'p' }), { ok: false, reason: 'busy' });
+});

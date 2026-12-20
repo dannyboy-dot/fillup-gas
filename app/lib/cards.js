@@ -33,7 +33,7 @@ export function fillCardModel(forecast, areaCode, gradeKey, now) {
     title: TITLES[a.decision] ?? 'Trend only',
     headline,
     reason: a.reason,
-    accuracy: a.accuracy?.of ? `Right ${a.accuracy.right} of the last ${a.accuracy.of} weeks` : null,
+    accuracy: a.decision && a.accuracy?.of ? `Right ${a.accuracy.right} of the last ${a.accuracy.of} weeks` : null,
     note: gradeKey === 'diesel' ? 'Forecast covers regular gas' : 'Regular gas trend',
     asOf: `Forecast from ${monthDay(generated)}`,
     stale: now - generated > STALE_DAYS * DAY ? `Forecast is from ${monthDay(generated)} and may be out of date` : null,

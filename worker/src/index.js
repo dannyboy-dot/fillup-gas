@@ -71,7 +71,7 @@ export default {
     } catch {
       return json(502, { error: 'upstream' }, origin);
     }
-    if (res.status === 429) return json(429, { error: 'cap' }, origin);
+    if (res.status === 429) return json(503, { error: 'busy' }, origin);
     if (!res.ok) return json(502, { error: 'upstream' }, origin);
     return json(200, trimPlaces(await res.json()), origin);
   },

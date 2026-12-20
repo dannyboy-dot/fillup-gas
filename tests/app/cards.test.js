@@ -89,3 +89,9 @@ test('low confidence keeps the U.S. abbreviation intact', () => {
   const m = fillCardModel(fc({ NUS: area({ name: 'the U.S.', low_confidence: true }) }), 'NUS', 'regular', NOW);
   assert.equal(m.headline, 'Expect about 8¢ lower over the next 2 weeks in the U.S. (low confidence)');
 });
+
+test('no accuracy line when the card gives no advice', () => {
+  const m = fillCardModel(fc({ R20: area({ decision: null, accuracy: { right: 3, of: 10, beats_no_change: false, mae_model: 6, mae_naive: 5 } }) }), 'R20', 'regular', NOW);
+  assert.equal(m.title, 'Trend only');
+  assert.equal(m.accuracy, null);
+});

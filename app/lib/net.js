@@ -15,6 +15,7 @@ export async function fetchStations({ base, lat, lng, radius, passcode }) {
   }
   if (res.status === 401) return { ok: false, reason: 'passcode' };
   if (res.status === 429) return { ok: false, reason: 'cap' };
+  if (res.status === 503) return { ok: false, reason: 'busy' };
   if (!res.ok) return { ok: false, reason: 'error' };
   const body = await res.json();
   return { ok: true, stations: body.stations ?? [] };
@@ -29,5 +30,26 @@ export async function geocode(query) {
     return hit ? { lat: Number(hit.lat), lng: Number(hit.lon) } : null;
   } catch {
     return null;
+  }
+}
+
+// Per-device copy of the last station list, so reopening the app within 10 minutes doesn't call the server.
+const CACHE_KEY = 'fillup.stationsCache';
+
+export function readCachedStations(storage, key, nowMs) {
+  try {
+    const c = JSON.parse(storage.getItem(CACHE_KEY) ?? 'null');
+    if (!c || c.key !== key || shouldRefetch(c.fetchedAt, nowMs)) return null;
+    return { stations: c.stations, fetchedAt: c.fetchedAt };
+  } catch {
+    return null;
+  }
+}
+
+export function saveCachedStations(storage, key, stations, nowMs) {
+  try {
+    storage.setItem(CACHE_KEY, JSON.stringify({ key, stations, fetchedAt: nowMs }));
+  } catch {
+    // storage full or blocked: the cache is only a saving
   }
 }

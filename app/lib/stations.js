@@ -42,3 +42,9 @@ export function directionsUrl(lat, lng, userAgent = '') {
   if (/iPhone|iPad|iPod|Macintosh/.test(userAgent)) return `https://maps.apple.com/?daddr=${lat},${lng}`;
   return `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
 }
+
+// Like a pump sign: $3.199 reads as $3.19, never rounded up.
+export function formatPrice(p) {
+  if (p == null) return '—';
+  return `$${(Math.floor(Math.round(p * 1000) / 10) / 100).toFixed(2)}`;
+}

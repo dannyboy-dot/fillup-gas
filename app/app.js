@@ -1,9 +1,9 @@
 // Fill Up: wiring for the page. Logic lives in lib/ and is unit tested there.
-import { rankStations, directionsUrl } from './lib/stations.js';
-import { stateFromAddress, areaFor } from './lib/place.js';
-import { shouldRefetch, fetchStations, geocode } from './lib/net.js';
-import { fillCardModel, oddsCardModel } from './lib/cards.js';
-import { chartSvg } from './lib/chart.js';
+import { rankStations, directionsUrl, formatPrice } from './lib/stations.js?v=1';
+import { stateFromAddress, areaFor } from './lib/place.js?v=1';
+import { shouldRefetch, fetchStations, geocode, readCachedStations, saveCachedStations } from './lib/net.js?v=1';
+import { fillCardModel, oddsCardModel } from './lib/cards.js?v=1';
+import { chartSvg } from './lib/chart.js?v=1';
 
 // Set at deploy (Task 12): the Cloudflare Worker's URL, no trailing slash.
 const WORKER_URL = 'https://fillup-stations.REPLACE.workers.dev';
@@ -102,7 +102,7 @@ function renderStations() {
   const rows = rankStations(state.stations, state.grade, state.origin, new Date());
   $('station-list').innerHTML = rows.map((r) => `
     <li><a class="station" href="${directionsUrl(r.lat, r.lng, navigator.userAgent)}" target="_blank" rel="noopener">
-      <span class="price${r.price == null ? ' none' : ''}">${r.price == null ? '—' : `$${r.price.toFixed(2)}`}</span>
+      <span class="price${r.price == null ? ' none' : ''}">${formatPrice(r.price)}</span>
       <span class="station-name">${esc(r.name)}</span>
       <span class="station-meta">${r.miles.toFixed(1)} mi${r.age ? `<br>${r.age} ago` : ''}</span>
       <span class="station-addr">${esc(r.address)}</span>
@@ -139,6 +139,17 @@ async function loadStations({ force = false } = {}) {
     return;
   }
 
+  const cached = readCachedStations(localStorage, key, Date.now());
+  if (cached) {
+    state.stations = cached.stations;
+    state.lastFetch = cached.fetchedAt;
+    state.lastKey = key;
+    setStatus('');
+    learnState();
+    renderStations();
+    return;
+  }
+
   const passcode = store.get('passcode');
   if (!passcode) return askPasscode();
   setStatus('Loading station prices…');
@@ -147,6 +158,7 @@ async function loadStations({ force = false } = {}) {
     state.stations = r.stations;
     state.lastFetch = Date.now();
     state.lastKey = key;
+    saveCachedStations(localStorage, key, r.stations, state.lastFetch);
     setStatus(r.stations.length ? '' : 'No gas stations found nearby. Try 10 mi.');
     learnState();
     renderStations();
@@ -158,6 +170,7 @@ async function loadStations({ force = false } = {}) {
     return askPasscode(true);
   }
   if (r.reason === 'cap') return setStatus('Station prices are paused until tomorrow', true);
+  if (r.reason === 'busy') return setStatus('Too many searches right now. Try again in a minute.', true);
   if (r.reason === 'offline') return setStatus('Station prices need a connection', true);
   setStatus("Couldn't load station prices. Try again in a minute.", true);
 }

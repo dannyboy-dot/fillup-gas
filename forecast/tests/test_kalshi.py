@@ -75,3 +75,9 @@ def test_append_snapshot_one_line_per_day(tmp_path):
     append_snapshot(p, odds, date(2026, 12, 21))
     lines = p.read_text().splitlines()
     assert [json.loads(l)["date"] for l in lines] == ["2026-12-20", "2026-12-21"]
+
+
+def test_empty_order_book_is_not_fifty_percent():
+    assert market_chance({"yes_bid_dollars": "0.0000", "yes_ask_dollars": "1.0000", "last_price_dollars": "0.30"}) == 0.30
+    assert market_chance({"yes_bid_dollars": "0.0000", "yes_ask_dollars": "1.0000"}) is None
+    assert market_chance({"yes_bid_dollars": "0.0000", "yes_ask_dollars": "0.0100", "last_price_dollars": "0.0100"}) == 0.01

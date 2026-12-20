@@ -38,10 +38,11 @@ def _price(m: dict, name: str):
 
 def market_chance(m: dict) -> float | None:
     bid, ask = _price(m, "yes_bid"), _price(m, "yes_ask")
-    if bid is not None and ask is not None and ask > 0 and ask >= bid:
+    # Kalshi encodes "no bids" as 0 and "no asks" as 1; only a two-sided book has a meaningful midpoint.
+    if bid is not None and ask is not None and 0 < bid <= ask < 1:
         return round((bid + ask) / 2, 4)
     last = _price(m, "last_price")
-    if last is not None and last > 0:
+    if last is not None and 0 < last < 1:
         return round(last, 4)
     return None
 

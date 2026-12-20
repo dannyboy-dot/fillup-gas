@@ -117,13 +117,16 @@ test('31st request of the day returns 429 cap without calling Google', async () 
   assert.equal(calls.length, 0);
 });
 
-test('Google 429 maps to 429 cap; Google 500 maps to 502 upstream', async () => {
-  googleResponse = () => new Response('{}', { status: 429 });
-  let res = await worker.fetch(req(), env());
-  assert.equal(res.status, 429);
-  assert.deepEqual(await res.json(), { error: 'cap' });
+test('Google 500 maps to 502 upstream', async () => {
   googleResponse = () => new Response('{}', { status: 500 });
-  res = await worker.fetch(req(), env());
+  const res = await worker.fetch(req(), env());
   assert.equal(res.status, 502);
   assert.deepEqual(await res.json(), { error: 'upstream' });
+});
+
+test('Google 429 (per-minute quota) maps to 503 busy, not the daily cap', async () => {
+  googleResponse = () => new Response('{}', { status: 429 });
+  const res = await worker.fetch(req(), env());
+  assert.equal(res.status, 503);
+  assert.deepEqual(await res.json(), { error: 'busy' });
 });
