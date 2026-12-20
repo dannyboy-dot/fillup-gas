@@ -1,0 +1,358 @@
+{
+ "stations": [
+  {
+   "id": "demo-0",
+   "name": "Corner Fuel",
+   "address": "100 Corner St, St. Louis, MO 63100, USA",
+   "lat": 38.6006,
+   "lng": -90.24662,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.19,
+     "updated": "2026-12-20T13:00:00Z"
+    },
+    "DIESEL": {
+     "price": 3.74,
+     "updated": "2026-12-20T13:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-1",
+   "name": "Riverfront Gas",
+   "address": "117 Riverfront St, St. Louis, MO 63101, USA",
+   "lat": 38.58601,
+   "lng": -90.25662,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.26,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.96,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.61,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-2",
+   "name": "Gateway Fill",
+   "address": "134 Gateway St, St. Louis, MO 63102, USA",
+   "lat": 38.65705,
+   "lng": -90.16718,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.1,
+     "updated": "2026-12-18T09:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.8,
+     "updated": "2026-12-18T09:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-3",
+   "name": "Market St Fuel",
+   "address": "151 Market St, St. Louis, MO 63103, USA",
+   "lat": 38.61302,
+   "lng": -90.16543,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.4,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.75,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-4",
+   "name": "Arch City Gas",
+   "address": "168 Arch St, St. Louis, MO 63104, USA",
+   "lat": 38.59844,
+   "lng": -90.1477,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.4,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 4.1,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "DIESEL": {
+     "price": 3.95,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-5",
+   "name": "Union Fuel Stop",
+   "address": "185 Union St, St. Louis, MO 63105, USA",
+   "lat": 38.65704,
+   "lng": -90.23579,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.14,
+     "updated": "2026-12-20T06:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.84,
+     "updated": "2026-12-20T06:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.49,
+     "updated": "2026-12-20T06:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-6",
+   "name": "Soulard Gas",
+   "address": "202 Soulard St, St. Louis, MO 63106, USA",
+   "lat": 38.58567,
+   "lng": -90.1863,
+   "prices": {}
+  },
+  {
+   "id": "demo-7",
+   "name": "Lafayette Fuel",
+   "address": "219 Lafayette St, St. Louis, MO 63107, USA",
+   "lat": 38.60189,
+   "lng": -90.22932,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.13,
+     "updated": "2026-12-18T09:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.83,
+     "updated": "2026-12-18T09:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.48,
+     "updated": "2026-12-18T09:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-8",
+   "name": "Midtown Fill",
+   "address": "236 Midtown St, St. Louis, MO 63108, USA",
+   "lat": 38.66105,
+   "lng": -90.25813,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.14,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.84,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "DIESEL": {
+     "price": 3.69,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-9",
+   "name": "Grand Ave Gas",
+   "address": "253 Grand St, St. Louis, MO 63109, USA",
+   "lat": 38.6618,
+   "lng": -90.198,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.2,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.55,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-10",
+   "name": "Tower Grove Fuel",
+   "address": "270 Tower St, St. Louis, MO 63100, USA",
+   "lat": 38.6201,
+   "lng": -90.23964,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.14,
+     "updated": "2026-12-20T15:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.84,
+     "updated": "2026-12-20T15:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-11",
+   "name": "Cherokee St Gas",
+   "address": "287 Cherokee St, St. Louis, MO 63101, USA",
+   "lat": 38.58511,
+   "lng": -90.20348,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.49,
+     "updated": "2026-12-18T09:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 4.19,
+     "updated": "2026-12-18T09:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.84,
+     "updated": "2026-12-18T09:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-12",
+   "name": "Benton Park Fuel",
+   "address": "304 Benton St, St. Louis, MO 63102, USA",
+   "lat": 38.63046,
+   "lng": -90.20245,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.16,
+     "updated": "2026-12-20T12:00:00Z"
+    },
+    "DIESEL": {
+     "price": 3.71,
+     "updated": "2026-12-20T12:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-13",
+   "name": "Dutchtown Gas",
+   "address": "321 Dutchtown St, St. Louis, MO 63103, USA",
+   "lat": 38.58364,
+   "lng": -90.14938,
+   "prices": {}
+  },
+  {
+   "id": "demo-14",
+   "name": "Carondelet Fill",
+   "address": "338 Carondelet St, St. Louis, MO 63104, USA",
+   "lat": 38.60463,
+   "lng": -90.2163,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.36,
+     "updated": "2026-12-20T06:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 4.06,
+     "updated": "2026-12-20T06:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-15",
+   "name": "Hill Fuel",
+   "address": "355 Hill St, St. Louis, MO 63105, USA",
+   "lat": 38.64044,
+   "lng": -90.23515,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.15,
+     "updated": "2026-12-20T15:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.5,
+     "updated": "2026-12-20T15:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-16",
+   "name": "Forest Park Gas",
+   "address": "372 Forest St, St. Louis, MO 63106, USA",
+   "lat": 38.64782,
+   "lng": -90.2257,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.28,
+     "updated": "2026-12-20T12:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.98,
+     "updated": "2026-12-20T12:00:00Z"
+    },
+    "DIESEL": {
+     "price": 3.83,
+     "updated": "2026-12-20T12:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-17",
+   "name": "Central West Fuel",
+   "address": "389 Central St, St. Louis, MO 63107, USA",
+   "lat": 38.58921,
+   "lng": -90.14685,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.14,
+     "updated": "2026-12-20T15:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.84,
+     "updated": "2026-12-20T15:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.49,
+     "updated": "2026-12-20T15:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-18",
+   "name": "Old North Gas",
+   "address": "406 Old St, St. Louis, MO 63108, USA",
+   "lat": 38.58128,
+   "lng": -90.17532,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.44,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "demo-19",
+   "name": "Hyde Park Fuel",
+   "address": "423 Hyde St, St. Louis, MO 63109, USA",
+   "lat": 38.65049,
+   "lng": -90.14382,
+   "prices": {
+    "REGULAR_UNLEADED": {
+     "price": 3.0,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "PREMIUM": {
+     "price": 3.7,
+     "updated": "2026-12-20T10:00:00Z"
+    },
+    "MIDGRADE": {
+     "price": 3.35,
+     "updated": "2026-12-20T10:00:00Z"
+    }
+   }
+  }
+ ]
+}

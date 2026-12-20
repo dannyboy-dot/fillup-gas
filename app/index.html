@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fill Up</title>
+  <meta name="theme-color" content="#E6E9E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1C2124" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Fill Up">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="top">
+    <h1 class="brand">Fill Up</h1>
+    <label class="grade">
+      <span class="visually-hidden">Fuel grade</span>
+      <select id="grade">
+        <option value="regular">Regular</option>
+        <option value="midgrade">Midgrade</option>
+        <option value="premium">Premium</option>
+        <option value="diesel">Diesel</option>
+      </select>
+    </label>
+  </header>
+
+  <p id="demo-banner" class="banner" hidden>Demo stations: these prices aren't real.</p>
+  <div id="pull" class="pull" aria-hidden="true">Release to refresh</div>
+
+  <main id="tab-nearby" class="tab">
+    <section id="verdict" class="verdict" aria-live="polite">
+      <p class="verdict-word" id="verdict-word">…</p>
+      <p class="verdict-headline" id="verdict-headline">Loading the forecast.</p>
+      <p class="verdict-reason" id="verdict-reason"></p>
+      <div class="chart" id="chart"></div>
+      <div class="verdict-facts">
+        <span id="verdict-accuracy"></span>
+        <span id="verdict-note"></span>
+        <span id="verdict-asof"></span>
+      </div>
+      <p class="warn" id="verdict-stale" hidden></p>
+    </section>
+
+    <section class="odds" id="odds" aria-labelledby="odds-title">
+      <h2 id="odds-title">What traders expect (national)</h2>
+      <div id="odds-body"></div>
+      <p class="fine" id="odds-updated"></p>
+    </section>
+
+    <section class="stations" aria-labelledby="stations-title">
+      <div class="stations-head">
+        <h2 id="stations-title">Cheapest of the 20 nearest stations</h2>
+        <div class="radius" role="group" aria-label="Search radius">
+          <button type="button" data-radius="5" aria-pressed="true">5 mi</button>
+          <button type="button" data-radius="10" aria-pressed="false">10 mi</button>
+        </div>
+      </div>
+      <form id="search" class="search" hidden>
+        <label for="search-q">Search near a ZIP code or city</label>
+        <div class="search-row">
+          <input id="search-q" type="search" placeholder="63101 or St. Louis, MO" autocomplete="postal-code" required>
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <p class="status" id="stations-status" aria-live="polite"></p>
+      <ol class="station-list" id="station-list"></ol>
+      <div class="actions">
+        <button type="button" id="refresh">Refresh prices</button>
+        <button type="button" id="search-toggle" class="quiet">Search somewhere else</button>
+      </div>
+    </section>
+  </main>
+
+  <main id="tab-outlook" class="tab" hidden>
+    <section class="outlook" aria-labelledby="outlook-title">
+      <h2 id="outlook-title">The next 6 months</h2>
+      <p class="fine" id="outlook-label"></p>
+      <ol class="months" id="months"></ol>
+      <p class="status" id="outlook-status"></p>
+    </section>
+    <section class="odds" id="year-odds" hidden>
+      <h2>What traders expect for the year (national)</h2>
+      <div id="year-body"></div>
+    </section>
+  </main>
+
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" data-tab="nearby" aria-current="page">Nearby</button>
+    <button type="button" data-tab="outlook">Outlook</button>
+  </nav>
+
+  <dialog id="passcode">
+    <form method="dialog" id="passcode-form">
+      <h2>Enter the passcode</h2>
+      <p>Ask whoever shared Fill Up with you. You only need to do this once on this phone.</p>
+      <label for="passcode-input" class="visually-hidden">Passcode</label>
+      <input id="passcode-input" type="password" autocomplete="current-password" required>
+      <p class="warn" id="passcode-error" hidden>That passcode didn't work. Check it and try again.</p>
+      <button type="submit">Save passcode</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="app.js?v=1"></script>
+</body>
+</html>

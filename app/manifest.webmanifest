@@ -1,0 +1,14 @@
+{
+  "name": "Fill Up",
+  "short_name": "Fill Up",
+  "description": "Cheap gas nearby, and whether to fill up now or wait.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E6E9E8",
+  "theme_color": "#E6E9E8",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
