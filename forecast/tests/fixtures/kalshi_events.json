@@ -1,0 +1,451 @@
+{
+ "events": [
+  {
+   "event_ticker": "KXAAAGASW-26DEC21",
+   "series_ticker": "KXAAAGASW",
+   "title": "US gas prices this week",
+   "sub_title": "On Dec 21, 2026",
+   "strike_date": "2026-12-21T04:59:00Z",
+   "markets": [
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.1800",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.18,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.2000",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.2,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.2200",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.22,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.2400",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.24,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.2600",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.26,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.2800",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.28,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3000",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.3,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3200",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.32,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3300",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.33,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9800",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9800",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3400",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.34,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.4100",
+     "yes_ask_dollars": "0.4400",
+     "last_price_dollars": "0.4200",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3500",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.35,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0100",
+     "yes_ask_dollars": "0.0200",
+     "last_price_dollars": "0.0200",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3600",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.36,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3700",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.37,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.3800",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.38,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.4000",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.4,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.4200",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.42,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.4400",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.44,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.4600",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.46,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.4800",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.48,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.5000",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.5,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.5200",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.52,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.5400",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.54,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.5600",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.56,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASW-26DEC21-3.5800",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.58,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-21T04:59:00Z"
+    }
+   ]
+  },
+  {
+   "event_ticker": "KXAAAGASM-26DEC31",
+   "series_ticker": "KXAAAGASM",
+   "title": "Gas prices in the US in Dec 2026?",
+   "sub_title": "On Dec 31, 2026",
+   "strike_date": "2026-12-31T15:00:00Z",
+   "markets": [
+    {
+     "ticker": "KXAAAGASM-26DEC31-2.50",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 2.5,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-2.70",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 2.7,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-2.90",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 2.9,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9900",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.00",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9800",
+     "yes_ask_dollars": "1.0000",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.10",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.1,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9800",
+     "yes_ask_dollars": "0.9900",
+     "last_price_dollars": "0.9900",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.20",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.2,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.9800",
+     "yes_ask_dollars": "0.9900",
+     "last_price_dollars": "0.9800",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.30",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.3,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.6900",
+     "yes_ask_dollars": "0.7000",
+     "last_price_dollars": "0.7000",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.400",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.4,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.2200",
+     "yes_ask_dollars": "0.2300",
+     "last_price_dollars": "0.2200",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.40",
+     "status": "inactive",
+     "strike_type": "greater",
+     "floor_strike": 3.41,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0000",
+     "last_price_dollars": "0.0000",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.50",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.5,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0500",
+     "yes_ask_dollars": "0.0600",
+     "last_price_dollars": "0.0500",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.60",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.6,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0100",
+     "yes_ask_dollars": "0.0200",
+     "last_price_dollars": "0.0200",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.70",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.7,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0100",
+     "yes_ask_dollars": "0.0200",
+     "last_price_dollars": "0.0200",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.80",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.8,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0100",
+     "yes_ask_dollars": "0.0200",
+     "last_price_dollars": "0.0200",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-3.90",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 3.9,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0100",
+     "yes_ask_dollars": "0.0200",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-31T04:59:00Z"
+    },
+    {
+     "ticker": "KXAAAGASM-26DEC31-4.00",
+     "status": "active",
+     "strike_type": "greater",
+     "floor_strike": 4,
+     "cap_strike": null,
+     "yes_bid_dollars": "0.0000",
+     "yes_ask_dollars": "0.0100",
+     "last_price_dollars": "0.0100",
+     "close_time": "2026-12-31T04:59:00Z"
+    }
+   ]
+  }
+ ]
+}
